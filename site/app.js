@@ -275,7 +275,12 @@ function lockScreen(msg = "") {
     <div class="fine">Data is encrypted. Your passphrase never leaves this browser.</div></form></main>`;
   $("#unlock").onsubmit = async (e) => {
     e.preventDefault(); const btn = $("#go"); btn.textContent = "Unlocking…"; btn.disabled = true;
-    try { await unlock($("#pp").value, $("#rem").checked); } catch (err) { lockScreen("Wrong passphrase, or data not built yet."); }
+    const pass = $("#pp").value;
+    try { await unlock(pass, $("#rem").checked); } catch (err) {
+      let msg = "Wrong passphrase, or data not built yet.";
+      try { const b = await fetchBlob("tg.enc"); await decrypt(b, await deriveKey(pass, b.salt, b.iter)); msg = "That is your personal Telegram key. Enter the shared passphrase here first, then use \"Add personal key\" in the sidebar."; } catch {}
+      lockScreen(msg);
+    }
   };
 }
 async function unlock(pass, remember) {
