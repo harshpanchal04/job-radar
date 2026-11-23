@@ -1,0 +1,71 @@
+name: sync
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"     # every 6 hours (UTC), off the hour to avoid GitHub's top-of-hour queue
+    - cron: "41 2 * * 1"       # Mondays: also re-detect company job boards
+  workflow_dispatch:            # "Run workflow" button
+    inputs:
+      discover:
+        description: "Re-detect company job boards first"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write    # commit state/ (ids, hashes, opportunity cache: no Telegram content)
+  pages: write
+  id-token: write
+  models: read       # free LLM judge via GitHub Models for the Opportunities tab
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Re-detect company job boards (weekly run, or when asked)
+        if: ${{ inputs.discover || github.event.schedule == '41 2 * * 1' }}
+        run: python -m radar.discover
+
+      - name: Build
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_GROUP: ${{ secrets.TG_GROUP }}
+          SITE_PASSPHRASE: ${{ secrets.SITE_PASSPHRASE }}
+          TG_PASSPHRASE: ${{ secrets.TG_PASSPHRASE }}
+          DIGEST_BOT_TOKEN: ${{ secrets.DIGEST_BOT_TOKEN }}
+          DIGEST_CHAT_ID: ${{ secrets.DIGEST_CHAT_ID }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m radar.build
+
+      - name: Commit state (keeps the schedule alive; no private content)
+        run: |
+          git config user.name "job-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state data/companies.json data/companies_unmatched.txt 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "sync $(date -u +%Y-%m-%dT%H:%MZ)" && git push || true
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+      - id: deploy
+        uses: actions/deploy-pages@v4

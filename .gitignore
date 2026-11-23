@@ -1,0 +1,8 @@
+secrets.env
+*.session
+*.session-journal
+__pycache__/
+.venv/
+out/
+.DS_Store
+plain.json

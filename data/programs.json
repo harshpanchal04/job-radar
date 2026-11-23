@@ -1,0 +1,258 @@
+[
+ {
+  "name": "Anthropic careers (fellows, residencies)",
+  "url": "https://www.anthropic.com/careers",
+  "org": "Anthropic",
+  "cat": "fellowship",
+  "note": "Frontier lab; watch for Fellows/residency calls",
+  "who": "all"
+ },
+ {
+  "name": "OpenAI Residency",
+  "url": "https://openai.com/residency/",
+  "org": "OpenAI",
+  "cat": "residency",
+  "note": "Research residency for non-traditional backgrounds",
+  "who": "all"
+ },
+ {
+  "name": "Google student programs",
+  "url": "https://buildyourfuture.withgoogle.com/programs",
+  "org": "Google",
+  "cat": "internship",
+  "note": "STEP, SWE internships, scholarships",
+  "who": "all"
+ },
+ {
+  "name": "Google Summer of Code",
+  "url": "https://summerofcode.withgoogle.com/",
+  "org": "Google",
+  "cat": "open source",
+  "note": "Paid OSS contributions, open to students worldwide",
+  "who": "all"
+ },
+ {
+  "name": "MLH Fellowship",
+  "url": "https://fellowship.mlh.io/",
+  "org": "MLH",
+  "cat": "fellowship",
+  "note": "Remote OSS/SWE fellowship with stipend",
+  "who": "all"
+ },
+ {
+  "name": "LFX Mentorship",
+  "url": "https://lfx.linuxfoundation.org/tools/mentorship/",
+  "org": "Linux Foundation",
+  "cat": "open source",
+  "note": "Paid mentorships on CNCF/K8s projects",
+  "who": "all"
+ },
+ {
+  "name": "Outreachy",
+  "url": "https://www.outreachy.org/",
+  "org": "Outreachy",
+  "cat": "open source",
+  "note": "Paid remote OSS internships, underrepresented groups",
+  "who": "women"
+ },
+ {
+  "name": "MATS",
+  "url": "https://www.matsprogram.org/",
+  "org": "MATS",
+  "cat": "fellowship",
+  "note": "AI alignment research scholars program",
+  "who": "all"
+ },
+ {
+  "name": "SPAR",
+  "url": "https://sparai.org/",
+  "org": "SPAR",
+  "cat": "fellowship",
+  "note": "Part-time remote AI safety research",
+  "who": "all"
+ },
+ {
+  "name": "Epoch AI careers",
+  "url": "https://epoch.ai/careers",
+  "org": "Epoch AI",
+  "cat": "research",
+  "note": "AI forecasting research roles",
+  "who": "all"
+ },
+ {
+  "name": "Emergent Ventures",
+  "url": "https://www.mercatus.org/emergent-ventures",
+  "org": "Mercatus",
+  "cat": "grant",
+  "note": "Fast grants for ambitious young people, global",
+  "who": "all"
+ },
+ {
+  "name": "Thiel Fellowship",
+  "url": "https://thielfellowship.org/",
+  "org": "Thiel Foundation",
+  "cat": "fellowship",
+  "note": "$200k to build instead of college",
+  "who": "all"
+ },
+ {
+  "name": "Z Fellows",
+  "url": "https://www.zfellows.com/",
+  "org": "Z Fellows",
+  "cat": "grant",
+  "note": "$10k + network for builders",
+  "who": "all"
+ },
+ {
+  "name": "Neo Scholars",
+  "url": "https://neo.com/scholars",
+  "org": "Neo",
+  "cat": "fellowship",
+  "note": "Mentorship for top CS students",
+  "who": "all"
+ },
+ {
+  "name": "AI Grant",
+  "url": "https://aigrant.com/",
+  "org": "AI Grant",
+  "cat": "grant",
+  "note": "Funding for AI-native products",
+  "who": "all"
+ },
+ {
+  "name": "Y Combinator apply",
+  "url": "https://www.ycombinator.com/apply",
+  "org": "YC",
+  "cat": "accelerator",
+  "note": "Batch application dates",
+  "who": "all"
+ },
+ {
+  "name": "Entrepreneur First",
+  "url": "https://www.joinef.com/",
+  "org": "EF",
+  "cat": "accelerator",
+  "note": "Talent investor, India cohorts",
+  "who": "all"
+ },
+ {
+  "name": "South Park Commons",
+  "url": "https://www.southparkcommons.com/",
+  "org": "SPC",
+  "cat": "community",
+  "note": "Founder fellowship",
+  "who": "all"
+ },
+ {
+  "name": "Recurse Center",
+  "url": "https://www.recurse.com/",
+  "org": "Recurse",
+  "cat": "residency",
+  "note": "Free programming retreat",
+  "who": "all"
+ },
+ {
+  "name": "Mitacs Globalink Research Internship",
+  "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
+  "org": "Mitacs",
+  "cat": "internship",
+  "note": "Funded summer research in Canada, India eligible",
+  "who": "all"
+ },
+ {
+  "name": "DAAD WISE",
+  "url": "https://www.daad.in/en/find-funding/scholarship-database/",
+  "org": "DAAD",
+  "cat": "internship",
+  "note": "Funded research internships in Germany for Indian students",
+  "who": "all"
+ },
+ {
+  "name": "Charpak Research Internship",
+  "url": "https://www.inde.campusfrance.org/charpak-research-internship-program",
+  "org": "Campus France",
+  "cat": "internship",
+  "note": "Funded research internships in France for Indians",
+  "who": "all"
+ },
+ {
+  "name": "ETH Student Summer Research Fellowship",
+  "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+  "org": "ETH Zurich",
+  "cat": "internship",
+  "note": "Funded CS summer research",
+  "who": "all"
+ },
+ {
+  "name": "EPFL Summer@EPFL",
+  "url": "https://www.epfl.ch/schools/ic/education/summer-at-epfl/",
+  "org": "EPFL",
+  "cat": "internship",
+  "note": "Funded CS summer research",
+  "who": "all"
+ },
+ {
+  "name": "Microsoft Research India",
+  "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/",
+  "org": "Microsoft",
+  "cat": "research",
+  "note": "Research Fellow program",
+  "who": "all"
+ },
+ {
+  "name": "Microsoft Imagine Cup",
+  "url": "https://imaginecup.microsoft.com/",
+  "org": "Microsoft",
+  "cat": "competition",
+  "note": "Global student startup competition",
+  "who": "all"
+ },
+ {
+  "name": "ETHGlobal events",
+  "url": "https://ethglobal.com/events",
+  "org": "ETHGlobal",
+  "cat": "hackathon",
+  "note": "Hackathons, travel support often available",
+  "who": "all"
+ },
+ {
+  "name": "Devfolio hackathons",
+  "url": "https://devfolio.co/hackathons",
+  "org": "Devfolio",
+  "cat": "hackathon",
+  "note": "Indian hackathons",
+  "who": "all"
+ },
+ {
+  "name": "Unstop hackathons",
+  "url": "https://unstop.com/hackathons",
+  "org": "Unstop",
+  "cat": "hackathon",
+  "note": "Indian competitions and hackathons",
+  "who": "all"
+ },
+ {
+  "name": "Kaggle competitions",
+  "url": "https://www.kaggle.com/competitions",
+  "org": "Kaggle",
+  "cat": "competition",
+  "note": "ML competitions with prizes",
+  "who": "all"
+ },
+ {
+  "name": "Google Girl Hackathon",
+  "url": "https://buildyourfuture.withgoogle.com/events/girlhackathon",
+  "org": "Google",
+  "cat": "hackathon",
+  "note": "Women students in India",
+  "who": "women"
+ },
+ {
+  "name": "Grace Hopper Celebration India",
+  "url": "https://ghc.anitab.org/",
+  "org": "AnitaB.org",
+  "cat": "conference",
+  "note": "Women in tech, scholarships",
+  "who": "women"
+ }
+]

@@ -1,0 +1,3 @@
+telethon==1.46.0
+cryptography>=43
+feedparser>=6.0

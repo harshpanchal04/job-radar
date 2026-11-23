@@ -1,0 +1,1626 @@
+[
+ {
+  "name": "APT Portfolio",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "aptportfolio",
+  "n": 1
+ },
+ {
+  "name": "Adyen",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "adyen",
+  "n": 243
+ },
+ {
+  "name": "Affirm",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "affirm",
+  "n": 222
+ },
+ {
+  "name": "Airbyte",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "airbyte",
+  "n": 14
+ },
+ {
+  "name": "Airwallex",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "airwallex",
+  "n": 496
+ },
+ {
+  "name": "Akuna Capital",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "akunacapital",
+  "n": 33
+ },
+ {
+  "name": "Anthropic",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "anthropic",
+  "n": 636
+ },
+ {
+  "name": "Anyscale",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "anyscale",
+  "n": 24
+ },
+ {
+  "name": "Apollo Research",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "lever",
+  "slug": "apolloresearch",
+  "n": null
+ },
+ {
+  "name": "Arc Institute",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "greenhouse",
+  "slug": "arcinstitute",
+  "n": 23
+ },
+ {
+  "name": "Arize AI",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "arizeai",
+  "n": 20
+ },
+ {
+  "name": "Baseten",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "baseten",
+  "n": 108
+ },
+ {
+  "name": "BitGo",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "bitgo",
+  "n": 59
+ },
+ {
+  "name": "Block",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "block",
+  "n": 184
+ },
+ {
+  "name": "Braintrust",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "braintrust",
+  "n": 32
+ },
+ {
+  "name": "Brave",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "brave",
+  "n": 9
+ },
+ {
+  "name": "Brex",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "brex",
+  "n": 249
+ },
+ {
+  "name": "Buildkite",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "buildkite",
+  "n": 12
+ },
+ {
+  "name": "Canonical",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "canonical",
+  "n": 318
+ },
+ {
+  "name": "Character AI",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "character",
+  "n": 13
+ },
+ {
+  "name": "Chime",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "chime",
+  "n": 80
+ },
+ {
+  "name": "Circle",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "circle",
+  "n": 6
+ },
+ {
+  "name": "CircleCI",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "circleci",
+  "n": 14
+ },
+ {
+  "name": "ClickHouse",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "clickhouse",
+  "n": 205
+ },
+ {
+  "name": "Cloudflare",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "cloudflare",
+  "n": 504
+ },
+ {
+  "name": "Cockroach Labs",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "cockroachlabs",
+  "n": 12
+ },
+ {
+  "name": "Coder",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "coder",
+  "n": 28
+ },
+ {
+  "name": "Cognition",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "cognition",
+  "n": 108
+ },
+ {
+  "name": "Cognition / Windsurf",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "cognition",
+  "n": 108
+ },
+ {
+  "name": "Cohere",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "cohere",
+  "n": 124
+ },
+ {
+  "name": "Coinbase",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "coinbase",
+  "n": 252
+ },
+ {
+  "name": "CoreWeave",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "greenhouse",
+  "slug": "coreweave",
+  "n": 321
+ },
+ {
+  "name": "Cred",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "cred",
+  "n": null
+ },
+ {
+  "name": "Cursor",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "cursor",
+  "n": 89
+ },
+ {
+  "name": "Databricks",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "databricks",
+  "n": 895
+ },
+ {
+  "name": "Datadog",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "datadog",
+  "n": 382
+ },
+ {
+  "name": "Decagon",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "decagon",
+  "n": 109
+ },
+ {
+  "name": "Deepgram",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "deepgram",
+  "n": 52
+ },
+ {
+  "name": "Docker",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "docker",
+  "n": 50
+ },
+ {
+  "name": "ElevenLabs",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "elevenlabs",
+  "n": 122
+ },
+ {
+  "name": "Epoch AI",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "lever",
+  "slug": "epoch-ai",
+  "n": null
+ },
+ {
+  "name": "FAR AI",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "lever",
+  "slug": "far-ai",
+  "n": null
+ },
+ {
+  "name": "Figma",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "greenhouse",
+  "slug": "figma",
+  "n": 147
+ },
+ {
+  "name": "Fireblocks",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "fireblocks",
+  "n": 35
+ },
+ {
+  "name": "Fireworks AI",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "fireworks",
+  "n": 105
+ },
+ {
+  "name": "Fivetran",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "fivetran",
+  "n": 196
+ },
+ {
+  "name": "Flow Traders",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "flowtraders",
+  "n": 41
+ },
+ {
+  "name": "Ghost",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "ghost",
+  "n": 4
+ },
+ {
+  "name": "GitLab",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "gitlab",
+  "n": 246
+ },
+ {
+  "name": "Glean",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "glean",
+  "n": 1
+ },
+ {
+  "name": "Goodfire",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "greenhouse",
+  "slug": "goodfire",
+  "n": 28
+ },
+ {
+  "name": "Grafana Labs",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "grafanalabs",
+  "n": 139
+ },
+ {
+  "name": "Graviton Research",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "graviton",
+  "n": 2
+ },
+ {
+  "name": "Groww",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "groww",
+  "n": 8
+ },
+ {
+  "name": "Harvey",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "harvey",
+  "n": 390
+ },
+ {
+  "name": "IMC Trading",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "imc",
+  "n": 151
+ },
+ {
+  "name": "Imbue",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "greenhouse",
+  "slug": "imbue",
+  "n": 2
+ },
+ {
+  "name": "Inngest",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "inngest",
+  "n": 2
+ },
+ {
+  "name": "Jane Street",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "janestreet",
+  "n": 216
+ },
+ {
+  "name": "Jump Trading",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "jumptrading",
+  "n": 85
+ },
+ {
+  "name": "Kong",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "kong",
+  "n": 126
+ },
+ {
+  "name": "Lambda",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "lambda",
+  "n": 96
+ },
+ {
+  "name": "LangChain",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "langchain",
+  "n": 102
+ },
+ {
+  "name": "Linear",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "linear",
+  "n": 32
+ },
+ {
+  "name": "LinkedIn",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "linkedin",
+  "n": null
+ },
+ {
+  "name": "LiveKit",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "livekit",
+  "n": 30
+ },
+ {
+  "name": "LlamaIndex",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "llamaindex",
+  "n": 3
+ },
+ {
+  "name": "METR",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "lever",
+  "slug": "metr",
+  "n": null
+ },
+ {
+  "name": "Mattermost",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "mattermost",
+  "n": 10
+ },
+ {
+  "name": "Meesho",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "meesho",
+  "n": null
+ },
+ {
+  "name": "Mem0",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "mem0",
+  "n": 1
+ },
+ {
+  "name": "Mercury",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "mercury",
+  "n": 70
+ },
+ {
+  "name": "Mirantis",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "mirantis",
+  "n": 107
+ },
+ {
+  "name": "Modal",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "modal",
+  "n": 52
+ },
+ {
+  "name": "Mollie",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "mollie",
+  "n": 48
+ },
+ {
+  "name": "Monzo",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "monzo",
+  "n": 53
+ },
+ {
+  "name": "MotherDuck",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "motherduck",
+  "n": 6
+ },
+ {
+  "name": "NVIDIA",
+  "ats": "workday",
+  "host": "nvidia.wd5.myworkdayjobs.com",
+  "tenant": "nvidia",
+  "site": "NVIDIAExternalCareerSite",
+  "tier": 3
+ },
+ {
+  "name": "Neon",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "neon",
+  "n": 1
+ },
+ {
+  "name": "Netlify",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "netlify",
+  "n": 6
+ },
+ {
+  "name": "Notion",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "notion",
+  "n": 170
+ },
+ {
+  "name": "Okta",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "okta",
+  "n": 373
+ },
+ {
+  "name": "OpenAI",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "openai",
+  "n": 852
+ },
+ {
+  "name": "PDT Partners",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "pdtpartners",
+  "n": 14
+ },
+ {
+  "name": "PagerDuty",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "pagerduty",
+  "n": 48
+ },
+ {
+  "name": "Paxos",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "paxos",
+  "n": 26
+ },
+ {
+  "name": "Perplexity",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "perplexity",
+  "n": 151
+ },
+ {
+  "name": "Physical Intelligence",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "physicalintelligence",
+  "n": 45
+ },
+ {
+  "name": "Pinecone",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "pinecone",
+  "n": 8
+ },
+ {
+  "name": "PingCAP",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "pingcap",
+  "n": 4
+ },
+ {
+  "name": "Plaid",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "plaid",
+  "n": 147
+ },
+ {
+  "name": "PlanetScale",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "planetscale",
+  "n": 12
+ },
+ {
+  "name": "Point72",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "point72",
+  "n": 202
+ },
+ {
+  "name": "Polygon Labs",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "polygon-labs",
+  "n": 6
+ },
+ {
+  "name": "Poolside",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "poolside",
+  "n": 4
+ },
+ {
+  "name": "PostHog",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "posthog",
+  "n": 9
+ },
+ {
+  "name": "Prefect",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "prefect",
+  "n": 5
+ },
+ {
+  "name": "Proton",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "proton",
+  "n": 15
+ },
+ {
+  "name": "Pure Storage",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "purestorage",
+  "n": 401
+ },
+ {
+  "name": "Ramp",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "ramp",
+  "n": 187
+ },
+ {
+  "name": "Redis",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "redis",
+  "n": 29
+ },
+ {
+  "name": "Redwood Research",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "redwoodresearch",
+  "n": 4
+ },
+ {
+  "name": "Remote.com",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "remote",
+  "n": 2
+ },
+ {
+  "name": "Replit",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "replit",
+  "n": 38
+ },
+ {
+  "name": "Ripple",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "ripple",
+  "n": 109
+ },
+ {
+  "name": "Robinhood",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "robinhood",
+  "n": 163
+ },
+ {
+  "name": "Rubrik",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "rubrik",
+  "n": 208
+ },
+ {
+  "name": "Runway",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "runway",
+  "n": 3
+ },
+ {
+  "name": "Scale AI",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "scaleai",
+  "n": 166
+ },
+ {
+  "name": "Schonfeld",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "schonfeld",
+  "n": 70
+ },
+ {
+  "name": "Sentry",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "sentry",
+  "n": 42
+ },
+ {
+  "name": "Sierra",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "sierra",
+  "n": 194
+ },
+ {
+  "name": "SingleStore",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "singlestore",
+  "n": 43
+ },
+ {
+  "name": "Snowflake",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "snowflake",
+  "n": 374
+ },
+ {
+  "name": "Starburst",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "starburst",
+  "n": 36
+ },
+ {
+  "name": "Stripe",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "stripe",
+  "n": 778
+ },
+ {
+  "name": "Supabase",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "supabase",
+  "n": 80
+ },
+ {
+  "name": "Swiggy",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "swiggy",
+  "n": 174
+ },
+ {
+  "name": "Sysdig",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "sysdig",
+  "n": null
+ },
+ {
+  "name": "Tailscale",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "tailscale",
+  "n": 89
+ },
+ {
+  "name": "Temporal",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "temporal",
+  "n": 92
+ },
+ {
+  "name": "Tinybird",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "tinybird",
+  "n": null
+ },
+ {
+  "name": "Together AI",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "togetherai",
+  "n": 76
+ },
+ {
+  "name": "Trigger.dev",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "triggerdev",
+  "n": 5
+ },
+ {
+  "name": "Twilio",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "twilio",
+  "n": 109
+ },
+ {
+  "name": "Uber",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "uber",
+  "n": 1
+ },
+ {
+  "name": "Unstructured",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "unstructured",
+  "n": 4
+ },
+ {
+  "name": "Vercel",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "vercel",
+  "n": 86
+ },
+ {
+  "name": "Virtu",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "virtu",
+  "n": 43
+ },
+ {
+  "name": "Voleon",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "voleon",
+  "n": 61
+ },
+ {
+  "name": "Warp",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "warp",
+  "n": 17
+ },
+ {
+  "name": "Weaviate",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "weaviate",
+  "n": 2
+ },
+ {
+  "name": "Wise",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "wise",
+  "n": 18
+ },
+ {
+  "name": "Writer",
+  "tier": 3,
+  "src": "frontier",
+  "ats": "ashby",
+  "slug": "writer",
+  "n": 46
+ },
+ {
+  "name": "Zapier",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "zapier",
+  "n": 9
+ },
+ {
+  "name": "Zed",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "zed",
+  "n": 2
+ },
+ {
+  "name": "Zilliz",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "zilliz",
+  "n": 12
+ },
+ {
+  "name": "n8n",
+  "tier": 3,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "n8n",
+  "n": 67
+ },
+ {
+  "name": "AQR",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "aqr",
+  "n": 41
+ },
+ {
+  "name": "Atlan",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "atlan",
+  "n": 7
+ },
+ {
+  "name": "Bitwarden",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "bitwarden",
+  "n": 40
+ },
+ {
+  "name": "Bureau",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "bureau",
+  "n": 17
+ },
+ {
+  "name": "Cardboard",
+  "tier": 2,
+  "src": "yc",
+  "ats": "ashby",
+  "slug": "cardboard",
+  "n": 7
+ },
+ {
+  "name": "Cerebras",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "cerebras",
+  "n": 132
+ },
+ {
+  "name": "Cisco",
+  "ats": "workday",
+  "host": "cisco.wd5.myworkdayjobs.com",
+  "tenant": "cisco",
+  "site": "Cisco_Careers",
+  "tier": 2
+ },
+ {
+  "name": "Composio",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "composio",
+  "n": 30
+ },
+ {
+  "name": "Dremio",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "dremio",
+  "n": 9
+ },
+ {
+  "name": "Elastic",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "elastic",
+  "n": 382
+ },
+ {
+  "name": "FamPay",
+  "tier": 2,
+  "src": "yc",
+  "ats": "lever",
+  "slug": "fampay",
+  "n": null
+ },
+ {
+  "name": "Galileo",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "galileo",
+  "n": 12
+ },
+ {
+  "name": "Hevo Data",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "hevodata",
+  "n": null
+ },
+ {
+  "name": "Infisical",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "infisical",
+  "n": 11
+ },
+ {
+  "name": "JFrog",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "jfrog",
+  "n": 78
+ },
+ {
+  "name": "Kodo",
+  "tier": 2,
+  "src": "yc",
+  "ats": "smartrecruiters",
+  "slug": "kodo",
+  "n": 1
+ },
+ {
+  "name": "MongoDB",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "mongodb",
+  "n": 417
+ },
+ {
+  "name": "Mozilla",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "mozilla",
+  "n": 138
+ },
+ {
+  "name": "Navi",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "navi",
+  "n": 2
+ },
+ {
+  "name": "Netradyne",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "netradyne",
+  "n": 39
+ },
+ {
+  "name": "New Relic",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "newrelic",
+  "n": 42
+ },
+ {
+  "name": "Nium",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "nium",
+  "n": null
+ },
+ {
+  "name": "Nurix AI",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "nurix",
+  "n": 24
+ },
+ {
+  "name": "Observe.ai",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "observeai",
+  "n": 10
+ },
+ {
+  "name": "Pine Labs",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "pine",
+  "n": 1
+ },
+ {
+  "name": "Pocket FM",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "pocketfm",
+  "n": null
+ },
+ {
+  "name": "Sarvam AI",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "sarvam",
+  "n": 42
+ },
+ {
+  "name": "ServiceNow",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "servicenow",
+  "n": 998
+ },
+ {
+  "name": "Slice",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "slice",
+  "n": 22
+ },
+ {
+  "name": "Smallest.ai",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "smallest",
+  "n": 3
+ },
+ {
+  "name": "StarTree",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "startree",
+  "n": 4
+ },
+ {
+  "name": "Tekion",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "tekion",
+  "n": 92
+ },
+ {
+  "name": "TrueFoundry",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "truefoundry",
+  "n": 20
+ },
+ {
+  "name": "Whatfix",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "whatfix",
+  "n": 1
+ },
+ {
+  "name": "WorldQuant",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "worldquant",
+  "n": 80
+ },
+ {
+  "name": "Yugabyte",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "yugabyte",
+  "n": 21
+ },
+ {
+  "name": "Zenoti",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "zenoti",
+  "n": 54
+ },
+ {
+  "name": "Zeta",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "zeta",
+  "n": null
+ },
+ {
+  "name": "Zscaler",
+  "tier": 2,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "zscaler",
+  "n": 387
+ },
+ {
+  "name": "Acron Aviation",
+  "tier": 1,
+  "src": "seed",
+  "ats": "lever",
+  "slug": "acronaviation",
+  "n": null
+ },
+ {
+  "name": "Celonis",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "celonis",
+  "n": 262
+ },
+ {
+  "name": "Certa",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "certa",
+  "n": 12
+ },
+ {
+  "name": "Clera",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "Clera",
+  "n": 305
+ },
+ {
+  "name": "Diagrid",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "Diagrid",
+  "n": 7
+ },
+ {
+  "name": "Enterpret",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "enterpret",
+  "n": 14
+ },
+ {
+  "name": "Fam",
+  "tier": 1,
+  "src": "seed",
+  "ats": "lever",
+  "slug": "fampay",
+  "n": null
+ },
+ {
+  "name": "FourKites",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "fourkites",
+  "n": 11
+ },
+ {
+  "name": "Freshworks",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "freshworks",
+  "n": 120
+ },
+ {
+  "name": "Glance",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "glance",
+  "n": 26
+ },
+ {
+  "name": "HackerRank",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "hackerrank",
+  "n": 31
+ },
+ {
+  "name": "Headout",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "headout",
+  "n": 17
+ },
+ {
+  "name": "Hook",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "hookmusic",
+  "n": 8
+ },
+ {
+  "name": "Karya",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "karya",
+  "n": 16
+ },
+ {
+  "name": "Metaforms",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "metaforms",
+  "n": 9
+ },
+ {
+  "name": "Mico",
+  "tier": 1,
+  "src": "seed",
+  "ats": "greenhouse",
+  "slug": "micoworks",
+  "n": 4
+ },
+ {
+  "name": "Mindtickle",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "mindtickle",
+  "n": null
+ },
+ {
+  "name": "OakNorth",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "oaknorth",
+  "n": 33
+ },
+ {
+  "name": "Paytm",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "lever",
+  "slug": "paytm",
+  "n": null
+ },
+ {
+  "name": "Quora",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "quora",
+  "n": 8
+ },
+ {
+  "name": "RainFocus",
+  "tier": 1,
+  "src": "seed",
+  "ats": "lever",
+  "slug": "rainfocus",
+  "n": null
+ },
+ {
+  "name": "Secfix",
+  "tier": 1,
+  "src": "seed",
+  "ats": "ashby",
+  "slug": "secfix",
+  "n": 17
+ },
+ {
+  "name": "Share India",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "ashby",
+  "slug": "share",
+  "n": 3
+ },
+ {
+  "name": "Sumo Logic",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "greenhouse",
+  "slug": "sumologic",
+  "n": 26
+ },
+ {
+  "name": "Unacademy",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "unacademy",
+  "n": 3
+ },
+ {
+  "name": "Upstox",
+  "tier": 1,
+  "src": "tier-list",
+  "ats": "smartrecruiters",
+  "slug": "upstox",
+  "n": 1
+ }
+]

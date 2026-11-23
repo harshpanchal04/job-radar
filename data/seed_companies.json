@@ -1,0 +1,2357 @@
+[
+{
+"name": "Glean",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Anthropic",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "AlphaGrep",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Point72",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Cognition / Windsurf",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "D. E. Shaw",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Databricks",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Millennium",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Nvidia",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "OpenAI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Rippling",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Squarepoint",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Stripe",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Affirm",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Cursor",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "ElevenLabs",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Fireworks AI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Jump Trading",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Modal",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Perplexity",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Poolside",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Revolut",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Together AI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "APT Portfolio",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Citadel Securities",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "DRW",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Hudson River Trading",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "IMC Trading",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Optiver",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Quadeye",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Qube Research & Technologies",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Susquehanna",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Uber",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Checkout.com",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Circle",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Fireblocks",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Ripple",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Google",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Graviton Research",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Mercury",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Ramp",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Sierra",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Tower Research",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Akuna Capital",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Aquatic Capital",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Balyasny",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Citadel",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Da Vinci",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Estee Advisors",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Flow Traders",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Headlands Technologies",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Marshall Wace",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "NK Securities",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Virtu",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Wolverine",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "XTX Markets",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Block",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Brex",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Bridgewater",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Chime",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Klarna",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Marqeta",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Monzo",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Paxos",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Robinhood",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Wise",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Five Rings",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Jane Street",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "PDT Partners",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Radix Trading",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Schonfeld",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Two Sigma",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Voleon",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Juspay",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Confluent",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Intuit",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Meesho",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Palo Alto Networks",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Razorpay",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Rubrik",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Supabase",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Deno",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "GitLab",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Pure Storage",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Adyen",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Automattic",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "BitGo",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Brave",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Canonical",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Directus",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Docker",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Fivetran",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Ghost",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Groww",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Mattermost",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Okta",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Polygon Labs",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "PostHog",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Redis",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Sentry",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Strapi",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Sysdig",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Zed",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Zepto",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Cockroach Labs",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Adobe",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Amazon",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Atlassian",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Booking.com",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Coinbase",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Deel",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Flipkart",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Microsoft",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "PagerDuty",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "PhonePe",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Remote.com",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Snowflake",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Swiggy",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Twilio",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Zomato",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Airbyte",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Airwallex",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Aiven",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Anyscale",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Arize AI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Astral",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Baseten",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Bloomberg",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Braintrust",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Buildkite",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Chronosphere",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "ClickHouse",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Cloudflare",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Coder",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Cohere",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "CrewAI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Dagster Labs",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "dbt Labs",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Deepgram",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "DuckDuckGo",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Formbricks",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Grafana Labs",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Groq",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Hugging Face",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Inngest",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Kong",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Kraken",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "LangChain",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Langfuse",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "LiveKit",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "LlamaIndex",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Meltano",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Mem0",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Mirantis",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "MotherDuck",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "n8n",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Neon",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Netlify",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Oven",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Pinecone",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "PingCAP",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "PlanetScale",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Prefect",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Proton",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Pulumi",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Qdrant",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "QuestDB",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Redpanda",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Replit",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "SingleStore",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Solo.io",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Sourcegraph",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Starburst",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Tailscale",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Temporal",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Tinybird",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Trigger.dev",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Unstructured",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Vercel",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Warp",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Weaviate",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Weights & Biases",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Zapier",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Zilliz",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Cred",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "LinkedIn",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Chainalysis",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "CircleCI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Scale AI",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Apple",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Datadog",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Mollie",
+"tier": 3,
+"src": "tier-list"
+},
+{
+"name": "Arcesium",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Atlan",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Cohesity",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Composio",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Eightfold.ai",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Hasura",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Nutanix",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Oracle OCI",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Postman",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Salesforce",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "ShareChat",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Walmart Global Tech",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Zeta",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Zscaler",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Bitwarden",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Infisical",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Sarvam AI",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "StarTree",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Appwrite",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Cal.com",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Cerebras",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Elastic",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Harness",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "JFrog",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Mozilla",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Netradyne",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "New Relic",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Nextcloud",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Rapido",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Galileo",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "HashiCorp",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "AQR",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "BlackRock",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Expedia",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Indeed",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "MakeMyTrip",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Myntra",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Navi",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "PayPal",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "ServiceNow",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Dremio",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Dynatrace",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "MongoDB",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Nium",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Dolat Capital",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "WorldQuant",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Atomicwork",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Bureau",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Neysa",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Nurix AI",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Observe.ai",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Pixxel",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Portkey",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Red Hat",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Rocketlane",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Simplismart",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Smallest.ai",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "SUSE",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "TrueFoundry",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Hevo Data",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Setu",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Cashfree",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Chargebee",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "CleverTap",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Couchbase",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Jumbotail",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Jupiter",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Lenskart",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "NetApp",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Open Financial",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Perfios",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Pine Labs",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Pocket FM",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Scapia",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Slice",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Smallcase",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Spinny",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Ultrahuman",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Uniphore",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Whatfix",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Yellow.ai",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Zolve",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Hotstar",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Rakuten",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Sprinklr",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Tekion",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Udaan",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Yugabyte",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Darwinbox",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Fi Money",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "Zenoti",
+"tier": 2,
+"src": "tier-list"
+},
+{
+"name": "BrowserStack",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Cloudphysician",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Fyle",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Prophecy.io",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Scrut Automation",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Skit.ai",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Sprinto",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Spyne",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Zerodha",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Zluri",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Finbox",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Hyperface",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Angel One",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Ather Energy",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Dhan",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Exotel",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Gnani.ai",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Hoppscotch",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Keploy",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Kuku FM",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "LeadSquared",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "M2P Fintech",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Nomura",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Procol",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Ultraviolette",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Vymo",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Zetwerk",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Coinswitch Kuber",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Freshworks",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Goldman Sachs",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "JP Morgan Chase",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Khatabook",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Mindtickle",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Morgan Stanley",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Rupeek",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Upstox",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "BharatPe",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Gupshup",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Hashnode",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Kissflow",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Krutrim",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Lentra",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Paytm",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Sumo Logic",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "SuperOps",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Zoho",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "CoinDCX",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Share India",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Ola",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Wadhwani AI",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Apna",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Blackbuck",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Licious",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "MobiKwik",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Ninjacart",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Oyo",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Samsung",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Unacademy",
+"tier": 1,
+"src": "tier-list"
+},
+{
+"name": "Anthropic",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "OpenAI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Mistral AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Cohere",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Scale AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Hugging Face",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Perplexity",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Imbue",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Runway",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Physical Intelligence",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Allen Institute for AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Together AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Modal",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Anysphere",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Cognition",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Poolside",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Character AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "ElevenLabs",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Harvey",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Sierra",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Replit",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Vercel",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Supabase",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Linear",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Notion",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Figma",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Ramp",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Brex",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Plaid",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Rippling",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Retool",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Datadog",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Cloudflare",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Databricks",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Snowflake",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Confluent",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Temporal",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Grafana Labs",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "PostHog",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Sentry",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Tailscale",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Pulumi",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "ClickHouse",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Cockroach Labs",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Weights & Biases",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Baseten",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Fireworks AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "LangChain",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "LlamaIndex",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Pinecone",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Weaviate",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Qdrant",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Glean",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Writer",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Hebbia",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Decagon",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Arc Institute",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Epoch AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Apollo Research",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "METR",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Redwood Research",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "FAR AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Goodfire",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Anyscale",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Groq",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Cerebras",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Lambda",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "CoreWeave",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Sarvam AI",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Krutrim",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Composio",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Portkey",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "TrueFoundry",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Atlan",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Postman",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Razorpay",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "CRED",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Zepto",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Groww",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Meesho",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "PhonePe",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Swiggy",
+"tier": 3,
+"src": "frontier"
+},
+{
+"name": "Headout",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"headout"
+]
+},
+{
+"name": "Snowflake",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"snowflake"
+]
+},
+{
+"name": "Diagrid",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"Diagrid"
+]
+},
+{
+"name": "Fam",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"fampay"
+]
+},
+{
+"name": "Metaforms",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"metaforms"
+]
+},
+{
+"name": "Hevo Data",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"hevodata"
+]
+},
+{
+"name": "Mico",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"micoworks"
+]
+},
+{
+"name": "POINT72",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"point72"
+]
+},
+{
+"name": "BitGo",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"bitgo"
+]
+},
+{
+"name": "Clera",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"Clera"
+]
+},
+{
+"name": "Secfix",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"secfix"
+]
+},
+{
+"name": "OakNorth",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"oaknorth"
+]
+},
+{
+"name": "Acron Aviation",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"acronaviation"
+]
+},
+{
+"name": "Enterpret",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"enterpret"
+]
+},
+{
+"name": "Karya",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"karya"
+]
+},
+{
+"name": "Hook",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"hookmusic"
+]
+},
+{
+"name": "FourKites",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"fourkites"
+]
+},
+{
+"name": "Snowflake",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"snowflake"
+]
+},
+{
+"name": "HackerRank",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"hackerrank"
+]
+},
+{
+"name": "HackerRank",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"hackerrank"
+]
+},
+{
+"name": "FourKites",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"fourkites"
+]
+},
+{
+"name": "Headout",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"headout"
+]
+},
+{
+"name": "Certa",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"certa"
+]
+},
+{
+"name": "Quora",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"quora"
+]
+},
+{
+"name": "Glance",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"glance"
+]
+},
+{
+"name": "Meesho",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"meesho"
+]
+},
+{
+"name": "RainFocus",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"rainfocus"
+]
+},
+{
+"name": "Enterpret",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"enterpret"
+]
+},
+{
+"name": "Celonis",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"celonis"
+]
+},
+{
+"name": "Snowflake",
+"tier": 1,
+"src": "seed",
+"slugs": [
+"snowflake"
+]
+}
+]

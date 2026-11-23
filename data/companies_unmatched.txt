@@ -1,0 +1,237 @@
+Adalat AI
+Adobe
+Aiven
+AlgoTest
+AlgoUniversity
+Allen Institute for AI
+AlphaGrep
+Amazon
+Angel One
+Anysphere
+Apna
+Apollo
+Apple
+Appwrite
+Aquatic Capital
+Aravolta
+Arcesium
+Astral
+Ather Energy
+Atlassian
+Atomicwork
+Automattic
+Balyasny
+Betterhalf
+BharatPe
+Binks
+BlackRock
+Blackbuck
+Bloomberg
+Bolna AI
+Booking.com
+Bridgewater
+BrowserStack
+BusinessOnBot
+Cal.com
+Cashfree
+Cashfree Payments
+Chainalysis
+Chargebee
+Checkout.com
+Chronosphere
+Citadel
+Citadel Securities
+Cityfurnish
+CleverTap
+ClickPe
+Clinikally
+Cloudphysician
+Codingal
+Cohesity
+CoinDCX
+Coinswitch Kuber
+Confluent
+Couchbase
+Coulomb AI
+CrewAI
+D. E. Shaw
+DRW
+Da Vinci
+Dagster Labs
+Darwinbox
+Deel
+Deno
+Dhan
+Directus
+Dolat Capital
+Drip Capital
+DuckDuckGo
+Dynatrace
+Eightfold.ai
+Enerjazz
+Estee Advisors
+Exotel
+Expedia
+Explorex
+Fi Money
+Finbox
+Five Rings
+Flipkart
+Formbricks
+FrontPage
+Fyle
+Gnani.ai
+GoSats
+Goldman Sachs
+Google
+GroMo
+Groq
+Gupshup
+Harness
+HashiCorp
+Hashnode
+Hasura
+Headlands Technologies
+Hebbia
+Helloverify
+Hoppscotch
+Hotstar
+Hudson River Trading
+Hugging Face
+Hyperface
+IMT Care
+Indeed
+Infer
+InferEdge
+Infinity
+Inito
+Intuit
+JP Morgan Chase
+Jumbotail
+Jupiter
+Juspay
+Kalam Labs
+Keploy
+Khatabook
+Kissflow
+Klarna
+Kraken
+Krutrim
+Kuku FM
+Lab0
+Landeed
+Langfuse
+LeadSquared
+Leena AI
+Lenskart
+Lentra
+Licious
+M2P Fintech
+MakeMyTrip
+Marqeta
+Marshall Wace
+Material Depot
+Meltano
+Microsoft
+Millennium
+Mistral AI
+MobiKwik
+Morgan Stanley
+Morphle Labs
+Myntra
+NK Securities
+Neodocs
+NetApp
+Nextcloud
+Neysa
+Ninjacart
+Nomura
+Nutanix
+Nvidia
+Ola
+OneFin
+Open Financial
+Optifye.ai
+Optiver
+Oracle OCI
+Oven
+Oyo
+Palo Alto Networks
+PayPal
+Perfios
+PhonePe
+Pixxel
+Portkey
+Postman
+PrimeVault
+Procol
+Prophecy.io
+Pulumi
+Qdrant
+Quadeye
+Qube Research & Technologies
+QuestDB
+Radix Trading
+Rakuten
+Rapido
+Razorpay
+Red Hat
+Redpanda
+Retool
+Revolut
+Rippling
+Rivia.AI
+RocketSDR
+Rocketlane
+Rupeek
+SUSE
+Salesforce
+Samsung
+Scapia
+Scrut Automation
+Setu
+ShareChat
+ShortLoop
+Simplismart
+Skit.ai
+Smallcase
+Solo.io
+Sourcegraph
+Spinny
+Sprinklr
+Sprinto
+Spyne
+Squarepoint
+Strapi
+SuperKalam
+SuperOps
+SureBright
+Susquehanna
+Swadesh
+Tower Research
+Two Sigma
+Udaan
+Ultrahuman
+Ultraviolette
+Uniphore
+Vahan
+Vymo
+Wadhwani AI
+Walmart Global Tech
+Weekday
+Weights & Biases
+Wifi Dabba, Inc.
+Wolverine
+XTX Markets
+Yellow.ai
+Zepto
+Zerodha
+Zetwerk
+ZiffyHomes
+Zluri
+Zoho
+Zolve
+Zomato
+Zuddl
+dbt Labs
+xPay
