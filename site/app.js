@@ -32,6 +32,7 @@ const I = {
   moon: '<path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/>',
   key: '<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/>',
   lock: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+  flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
 };
 const ic = (n, cls = "") => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
 
@@ -52,11 +53,20 @@ const DEFAULT_PROFILE = { name: "", grad: 2026, locs: ["blr", "india", "remote"]
 const S = {
   shared: null, personal: null, items: [], view: ls.get("view", "today"), q: "", sel: null, limit: 120,
   profile: ls.get("profile", null), marks: ls.get("marks", {}), lastVisit: ls.get("lastVisit", 0),
-  f: Object.assign({ fresh: "7d", kind: "all", locs: [], tracks: [], srcs: [], hideDone: true, sort: "score", elig: "good", cats: [], funded: false, pstatus: "all" }, ls.get("filters", {})),
+  reported: new Set(ls.get("reported", [])), snaps: ls.get("snaps", {}),
+  f: Object.assign({ fresh: "7d", kind: "all", locs: [], tracks: [], srcs: [], hideDone: true, hideClosed: true, trust: true, trustMin: 1, sort: "score", elig: "good", fees: "nofee", cats: [], funded: false, pstatus: "all" }, ls.get("filters", {})),
 };
 const saveF = () => ls.set("filters", S.f);
 const mark = (id) => S.marks[id] || null;
-function setMark(id, m) { if (S.marks[id] === m) delete S.marks[id]; else S.marks[id] = m; ls.set("marks", S.marks); toast(S.marks[id] ? { save: "Saved", applied: "Marked applied", hide: "Hidden" }[m] : "Cleared"); render(); }
+const closedWhy = (i) => (i.meta?.closed ? "Link closed" : S.reported.has(i.id) ? "You reported closed" : S.f.trust && (i.meta?.reports || 0) >= S.f.trustMin ? `Reported closed ×${i.meta.reports}` : (i.deadline && daysTo(i.deadline) < 0) ? "Deadline passed" : null);
+function reportClosed(id) {
+  S.reported.add(id); ls.set("reported", [...S.reported]);
+  const repo = S.shared?.meta?.repo;
+  if (repo) window.open(`https://github.com/${repo}/issues/new?title=${encodeURIComponent("closed: " + id)}&body=${encodeURIComponent("Reported from job-radar. Submit to share with everyone who trusts community reports.")}`, "_blank", "noopener");
+  toast(repo ? "Hidden for you · submit the issue to tell others" : "Hidden for you"); render();
+}
+function setMark(id, m) { if (S.marks[id] === m) delete S.marks[id]; else S.marks[id] = m; ls.set("marks", S.marks);
+  const it = S.items.find((x) => x.id === id); if (it && (m === "save" || m === "applied")) { const { body, _sc, ...snap } = it; S.snaps[id] = snap; ls.set("snaps", S.snaps); } toast(S.marks[id] ? { save: "Saved", applied: "Marked applied", hide: "Hidden" }[m] : "Cleared"); render(); }
 
 // ---------- scoring ----------
 function scoreJob(i, p) {
@@ -84,6 +94,7 @@ function scoreOpp(i, p) {
   const m = i.meta || {}; const R = []; let s = 0;
   if (m.eligible === "yes") { s += 5; R.push(["+5", "Eligible (judge)"]); } else if (m.eligible === "likely") { s += 4; R.push(["+4", "Likely eligible"]); } else if (m.eligible === "no") { s -= 8; R.push(["-8", "Not eligible"]); }
   if (m.tech) { s += 3; R.push(["+3", "Tech / CS relevant"]); }
+  if (m.fees === "fee") { s -= 4; R.push(["-4", "Charges an application/participation fee"]); } else if (m.fees === "free") { s += 1; R.push(["+1", "No application fee"]); }
   if (m.funded === "full" || m.funded === "likely") { s += 2; R.push(["+2", "Funded"]); } else if (m.funded === "partial") { s += 1; R.push(["+1", "Partly funded"]); }
   const d = daysTo(i.deadline); if (d != null && d >= 0 && d <= 21) { s += 1; R.push(["+1", `Deadline in ${d}d`]); }
   if ((i.tags || []).includes("women") && !p.women) { s -= 6; R.push(["-6", "Women-only"]); }
@@ -125,7 +136,11 @@ function base(view) {
     case "telegram": return it.filter((i) => i.src === "telegram");
     case "opps": return it.filter((i) => i.src === "opp");
     case "programs": return it.filter((i) => i.src === "program");
-    case "saved": return it.filter((i) => mark(i.id) === "save" || mark(i.id) === "applied");
+    case "saved": {
+      const have = new Set(it.map((i) => i.id));
+      const gone = Object.keys(S.marks).filter((id) => (S.marks[id] === "save" || S.marks[id] === "applied") && !have.has(id) && S.snaps[id]).map((id) => ({ ...S.snaps[id], _gone: true }));
+      return [...it.filter((i) => mark(i.id) === "save" || mark(i.id) === "applied"), ...gone];
+    }
   }
   return it;
 }
@@ -134,6 +149,7 @@ function visible(view = S.view) {
   let xs = base(view);
   if (view !== "saved" && f.hideDone) xs = xs.filter((i) => !mark(i.id) || mark(i.id) === "save");
   xs = xs.filter((i) => mark(i.id) !== "hide" || view === "saved");
+  if (view !== "saved" && S.f.hideClosed) xs = xs.filter((i) => !closedWhy(i));
   if (q) xs = xs.filter((i) => (i.title + " " + i.org + " " + i.location + " " + (i.summary || "") + " " + (i.tags || []).join(" ")).toLowerCase().includes(q));
   if (view === "jobs" || view === "telegram") {
     xs = xs.filter((i) => ageH(i.posted) <= FRESH[f.fresh]);
@@ -147,6 +163,8 @@ function visible(view = S.view) {
     else if (f.elig === "maybe") xs = xs.filter((i) => i.meta?.eligible !== "no");
     if (f.cats.length) xs = xs.filter((i) => f.cats.includes((i.tags || [])[0]));
     if (f.funded) xs = xs.filter((i) => ["full", "likely", "partial"].includes(i.meta?.funded));
+    if (f.fees === "nofee") xs = xs.filter((i) => !["fee", "mixed"].includes(i.meta?.fees));
+    else if (f.fees === "free") xs = xs.filter((i) => i.meta?.fees === "free");
     if (!S.profile?.women) xs = xs.filter((i) => !(i.tags || []).includes("women"));
   }
   if (view === "programs" && f.pstatus !== "all") xs = xs.filter((i) => i.meta?.status === f.pstatus);
@@ -171,7 +189,8 @@ function tagsFor(i) {
     const m = i.meta || {}, d = daysTo(i.deadline);
     return [`<span class="tag acc">${esc((i.tags || [])[0] || "opportunity")}</span>`,
       m.eligible === "yes" || m.eligible === "likely" ? '<span class="tag good">Likely eligible</span>' : m.eligible === "no" ? '<span class="tag bad">Not eligible</span>' : '<span class="tag">Check eligibility</span>',
-      m.funded === "full" || m.funded === "likely" ? '<span class="tag good">Funded</span>' : "", m.tech ? '<span class="tag">Tech</span>' : "",
+      m.funded === "full" || m.funded === "likely" ? '<span class="tag good">Funded</span>' : "",
+      m.fees === "free" ? '<span class="tag good">No fee</span>' : m.fees === "fee" ? '<span class="tag bad">Application fee</span>' : m.fees === "mixed" ? '<span class="tag warn">Fee unclear</span>' : "", m.tech ? '<span class="tag">Tech</span>' : "",
       d != null ? `<span class="tag ${d <= 7 ? "bad" : d <= 21 ? "warn" : ""}">${d < 0 ? "Closed" : "Due " + new Date(i.deadline).toLocaleDateString(undefined, { day: "numeric", month: "short" })}</span>` : ""].join("");
   }
   if (i.src === "program") {
@@ -187,7 +206,7 @@ function card(i, idx) {
   const m = mark(i.id), initial = (i.org || "?").trim()[0]?.toUpperCase() || "?";
   return `<article class="card ${S.sel === i.id ? "sel" : ""} ${m === "applied" ? "done" : ""}" data-id="${esc(i.id)}" style="animation-delay:${Math.min(idx, 12) * 18}ms" tabindex="-1">
     <div class="av" style="background:hsl(${hue(i.org)} 55% 48%)">${esc(initial)}</div>
-    <div><div class="org">${isNew(i) ? '<span class="newdot" title="New since last visit"></span>' : ""}<b>${esc(i.org)}</b>${srcTag(i)}</div>
+    <div><div class="org">${i._gone ? '<span class="tag bad">No longer listed</span>' : closedWhy(i) ? `<span class="tag bad">${esc(closedWhy(i))}</span>` : ""}${isNew(i) ? '<span class="newdot" title="New since last visit"></span>' : ""}<b>${esc(i.org)}</b>${srcTag(i)}</div>
       <div class="t">${esc(i.title)}</div><div class="tags">${tagsFor(i)}</div></div>
     <div class="right"><span class="age num">${ago(i.src === "program" ? i.posted : i.posted || i.first_seen)}</span>${scoreBars(i)}
       <div class="acts"><button class="ico ${m === "save" ? "on" : ""}" data-act="save" title="Save (s)">${ic("bookmark")}</button>
@@ -201,9 +220,9 @@ function filterBar() {
   if (v === "jobs" || v === "telegram")
     return `${seg("fresh", [["24h", "24h"], ["3d", "3d"], ["7d", "7d"], ["30d", "30d"]])}${seg("kind", [["all", "All"], ["intern", "Intern"], ["fulltime", "Full-time"]])}
       ${chips("locs", [["blr", "Bengaluru"], ["india", "India"], ["remote", "Remote"]])}${chips("tracks", [["swe", "SWE"], ["backend", "Backend"], ["data", "Data"], ["ai", "AI"], ["infra", "Infra"], ["frontend", "Frontend"]])}
-      ${v === "jobs" ? chips("srcs", [["board", "Careers"], ["hn", "HN"]]) : ""}<span class="spacer"></span>${sort([["score", "Best fit"], ["new", "Newest"], ["pay", "Pay"]])}`;
+      ${v === "jobs" ? chips("srcs", [["board", "Careers"], ["hn", "HN"]]) : ""}<button class="chip ${f.hideClosed ? "on" : ""}" data-toggle="hideClosed">Hide closed</button><span class="spacer"></span>${sort([["score", "Best fit"], ["new", "Newest"], ["pay", "Pay"]])}`;
   if (v === "opps")
-    return `${seg("elig", [["good", "Likely eligible"], ["maybe", "Not excluded"], ["all", "All"]])}
+    return `${seg("elig", [["good", "Likely eligible"], ["maybe", "Not excluded"], ["all", "All"]])}${seg("fees", [["any", "Any fee"], ["nofee", "No application fee"], ["free", "Confirmed free"]])}
       ${chips("cats", [["internship", "Internships"], ["fellowship", "Fellowships"], ["summer school", "Summer schools"], ["scholarship", "Scholarships"], ["competition", "Competitions"], ["hackathon", "Hackathons"], ["conference", "Conferences"], ["grant", "Grants"]])}
       <button class="chip ${f.funded ? "on" : ""}" data-toggle="funded">Funded</button><span class="spacer"></span>${sort([["score", "Best fit"], ["deadline", "Deadline"], ["new", "Newest"]])}`;
   if (v === "programs") return seg("pstatus", [["all", "All"], ["open", "Open"], ["watching", "Watching"], ["closed", "Closed"]]);
@@ -224,7 +243,8 @@ function detail() {
     <div class="applies">${applies}</div>
     <div class="row" style="gap:6px"><button class="btn sm ${m === "save" ? "accent" : ""}" data-act="save" data-id="${esc(i.id)}">${ic("bookmark")} ${m === "save" ? "Saved" : "Save"}</button>
       <button class="btn sm ${m === "applied" ? "accent" : ""}" data-act="applied" data-id="${esc(i.id)}">${ic("check")} ${m === "applied" ? "Applied" : "Mark applied"}</button>
-      <button class="btn sm ghost" data-act="hide" data-id="${esc(i.id)}">${ic("eye")} Hide</button></div>
+      <button class="btn sm ghost" data-act="hide" data-id="${esc(i.id)}">${ic("eye")} Hide</button>
+      ${i.src !== "program" ? `<button class="btn sm ghost" data-report="${esc(i.id)}" title="Report this post as closed">${ic("flag")} ${S.reported.has(i.id) ? "Reported" : "Report closed"}</button>` : ""}</div>
     <div class="why"><h4>Why it ranks · ${s.toFixed(1)}</h4><ul>${R.map(([d, t]) => `<li><b class="num" style="color:${d.startsWith("-") ? "var(--bad)" : "var(--good)"}">${esc(d)}</b> ${esc(t)}</li>`).join("")}</ul></div>
     ${added}${i.summary && i.src !== "board" ? `<p style="color:var(--ink-2)">${esc(i.summary)}</p>` : ""}
     ${i.body ? `<div class="body">${esc(i.body)}</div>` : ""}</aside>`;
@@ -321,6 +341,9 @@ function profileModal(first = false) {
     <div class="field"><label>Tracks</label><div class="opts">${[["swe", "SWE"], ["backend", "Backend"], ["data", "Data"], ["ai", "AI / ML"], ["infra", "Infra / DevOps"], ["frontend", "Frontend"], ["mobile", "Mobile"]].map(([v, l]) => opt("tracks", v, l)).join("")}</div></div>
     <div class="field"><label>Looking for</label><div class="opts">${[["intern", "Internships"], ["fulltime", "Full-time"]].map(([v, l]) => opt("kinds", v, l)).join("")}</div></div>
     <label class="check"><input type="checkbox" name="women" ${p.women ? "checked" : ""}> Show women-focused programs</label>
+    <div class="field" style="margin-top:14px"><label>Community "closed" reports</label><div class="row" style="flex-wrap:wrap">
+      <label class="check"><input type="checkbox" name="trust" ${S.f.trust ? "checked" : ""}> Trust reports from others</label>
+      <select class="sel" name="trustMin" style="height:30px;border-radius:8px;border:1px solid var(--line-2);background:var(--bg-2);padding:0 8px">${[1, 2, 3].map((n) => `<option value="${n}" ${S.f.trustMin === n ? "selected" : ""}>Hide at ${n}+ report${n > 1 ? "s" : ""}</option>`).join("")}</select></div></div>
     <div class="row" style="margin-top:20px;justify-content:flex-end"><button class="btn primary" type="submit">Save</button></div></form>`, (el) => {
     el.querySelectorAll("[data-k]").forEach((b) => b.onclick = () => {
       const k = b.dataset.k, v = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v;
@@ -329,6 +352,7 @@ function profileModal(first = false) {
     });
     $("#pf", el).onsubmit = (e) => { e.preventDefault(); const fd = new FormData(e.target); p.name = fd.get("name").trim(); p.women = !!fd.get("women");
       if (!p.locs.length) p.locs = ["anywhere"]; if (!p.kinds.length) p.kinds = ["intern", "fulltime"];
+      S.f.trust = !!fd.get("trust"); S.f.trustMin = +fd.get("trustMin") || 1; saveF();
       S.profile = p; ls.set("profile", p); el.remove(); render(); toast("Profile saved"); };
   });
 }
@@ -373,8 +397,9 @@ function go(view) { S._anim = true; S.view = view; S.sel = null; S.limit = 120; 
 
 // ---------- events ----------
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-view],[data-f],[data-chip],[data-toggle],[data-cmd],[data-act],.card");
+  const t = e.target.closest("[data-view],[data-f],[data-chip],[data-toggle],[data-cmd],[data-act],[data-report],.card");
   if (!t || !S.shared) return;
+  if (t.dataset.report) { e.stopPropagation(); return reportClosed(t.dataset.report); }
   if (t.dataset.view) return go(t.dataset.view);
   if (t.dataset.f) { S.f[t.dataset.f] = t.dataset.v; saveF(); return render(); }
   if (t.dataset.chip) { const k = t.dataset.chip, v = t.dataset.v; S.f[k] = S.f[k].includes(v) ? S.f[k].filter((x) => x !== v) : [...S.f[k], v]; saveF(); return render(); }

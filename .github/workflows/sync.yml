@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 */6 * * *"     # every 6 hours (UTC), off the hour to avoid GitHub's top-of-hour queue
     - cron: "41 2 * * 1"       # Mondays: also re-detect company job boards
+  issues:
+    types: [opened]             # a "closed: <id>" report rebuilds within ~3 min
   workflow_dispatch:            # "Run workflow" button
     inputs:
       discover:
@@ -16,6 +18,7 @@ permissions:
   pages: write
   id-token: write
   models: read       # free LLM judge via GitHub Models for the Opportunities tab
+  issues: write      # read "closed:" reports, close them once counted
 
 concurrency:
   group: sync
@@ -23,6 +26,7 @@ concurrency:
 
 jobs:
   build:
+    if: ${{ github.event_name != 'issues' || startsWith(github.event.issue.title, 'closed:') }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment:
@@ -54,6 +58,7 @@ jobs:
           DIGEST_CHAT_ID: ${{ secrets.DIGEST_CHAT_ID }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPORTERS: ${{ vars.REPORTERS }}   # optional: comma list of GitHub usernames whose reports count
         run: python -m radar.build
 
       - name: Commit state (keeps the schedule alive; no private content)

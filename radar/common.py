@@ -14,7 +14,7 @@ def now_iso():
     return NOW.isoformat(timespec="seconds")
 
 
-def http(url, data=None, headers=None, timeout=20, retries=2):
+def http(url, data=None, headers=None, timeout=20, retries=2, method=None):
     h = {"User-Agent": UA, "Accept": "application/json, text/html;q=0.9, */*;q=0.8"}
     h.update(headers or {})
     body = json.dumps(data).encode() if isinstance(data, (dict, list)) else data
@@ -22,7 +22,7 @@ def http(url, data=None, headers=None, timeout=20, retries=2):
         h["Content-Type"] = "application/json"
     for i in range(retries + 1):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h, method=method), timeout=timeout) as r:
                 return r.status, r.read()
         except urllib.error.HTTPError as e:
             if e.code in (404, 410, 401, 403, 422):

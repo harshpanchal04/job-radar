@@ -2,7 +2,7 @@
 Shared bundle (SITE_PASSPHRASE): boards, hn, programs, opps. Personal bundle (TG_PASSPHRASE): telegram."""
 import json, os, shutil, sys, time
 from .common import ROOT, OUT, STATE, now_iso, age_days, load_json, save_json
-from . import boards, hn, programs, opps, telegram_src, digest
+from . import boards, hn, programs, opps, telegram_src, digest, liveness
 from .crypto import encrypt
 
 
@@ -28,6 +28,10 @@ def main():
             continue
         res[k], health[k] = safe(k, fn)
 
+    for name, fn in (("liveness", lambda: liveness.apply_checks(res["telegram"]) or []),
+                     ("reports", lambda: liveness.apply_reports([i for v in res.values() for i in v]) or [])):
+        safe(name, fn)
+
     seen = load_json(STATE / "seen.json", {})
     for items in res.values():
         for i in items:
@@ -35,7 +39,7 @@ def main():
     seen = {k: v for k, v in seen.items() if age_days(v) <= 60}
     save_json(STATE / "seen.json", seen)
 
-    meta = dict(generated=now_iso(), health=health, v=1)
+    meta = dict(generated=now_iso(), health=health, v=1, repo=os.environ.get("GITHUB_REPOSITORY", ""))
     shared = dict(meta=meta, items=res["boards"] + res["hn"] + res["programs"] + res["opps"])
     personal = dict(meta=meta, items=res["telegram"])
 
