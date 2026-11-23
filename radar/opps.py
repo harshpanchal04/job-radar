@@ -43,6 +43,38 @@ MONTHS = "january|february|march|april|may|june|july|august|september|october|no
 DEADLINE = re.compile(rf"deadline[^.\n]{{0,40}}?((?:\d{{1,2}}(?:st|nd|rd|th)?\s+(?:{MONTHS}),?\s+20\d\d)|(?:(?:{MONTHS})\.?\s+\d{{1,2}}(?:st|nd|rd|th)?,?\s+20\d\d))", re.I)
 
 
+COUNTRIES = ["United States", "USA", "United Kingdom", "UK", "Canada", "Germany", "France", "Netherlands", "Switzerland", "Austria",
+             "Belgium", "Sweden", "Norway", "Denmark", "Finland", "Ireland", "Italy", "Spain", "Portugal", "Poland", "Czech Republic",
+             "Hungary", "Greece", "Turkey", "Estonia", "Luxembourg", "Japan", "South Korea", "Korea", "China", "Taiwan", "Hong Kong",
+             "Singapore", "Malaysia", "Thailand", "Indonesia", "Vietnam", "Philippines", "India", "UAE", "United Arab Emirates", "Dubai",
+             "Qatar", "Saudi Arabia", "Israel", "Egypt", "Morocco", "Kenya", "Nigeria", "Ghana", "Rwanda", "South Africa", "Australia",
+             "New Zealand", "Brazil", "Mexico", "Chile", "Argentina", "Colombia", "Russia", "Kazakhstan", "Uzbekistan", "Pakistan",
+             "Bangladesh", "Sri Lanka", "Nepal"]
+ALIAS = {"USA": "United States", "UK": "United Kingdom", "Korea": "South Korea", "UAE": "United Arab Emirates", "Dubai": "United Arab Emirates"}
+CITY = {"london": "United Kingdom", "oxford": "United Kingdom", "cambridge": "United Kingdom", "paris": "France", "berlin": "Germany",
+        "munich": "Germany", "vienna": "Austria", "zurich": "Switzerland", "geneva": "Switzerland", "lausanne": "Switzerland",
+        "amsterdam": "Netherlands", "tokyo": "Japan", "seoul": "South Korea", "beijing": "China", "shanghai": "China", "new york": "United States",
+        "boston": "United States", "san francisco": "United States", "washington": "United States", "toronto": "Canada", "vancouver": "Canada",
+        "brussels": "Belgium", "stockholm": "Sweden", "copenhagen": "Denmark", "helsinki": "Finland", "dublin": "Ireland", "rome": "Italy",
+        "madrid": "Spain", "barcelona": "Spain", "lisbon": "Portugal", "warsaw": "Poland", "prague": "Czech Republic", "budapest": "Hungary",
+        "istanbul": "Turkey", "doha": "Qatar", "nairobi": "Kenya", "kigali": "Rwanda", "sydney": "Australia", "melbourne": "Australia",
+        "bangalore": "India", "bengaluru": "India", "delhi": "India", "mumbai": "India"}
+COUNTRY_RX = re.compile(r"\b(" + "|".join(sorted(map(re.escape, COUNTRIES), key=len, reverse=True)) + r")\b")
+CITY_RX = re.compile(r"\b(" + "|".join(sorted(CITY, key=len, reverse=True)) + r")\b", re.I)
+ONLINE = re.compile(r"\b(online|virtual|remote|worldwide|global(ly)?)\b", re.I)
+
+
+def country_of(title, body):
+    for text in (title, body[:700]):
+        m = COUNTRY_RX.search(text)
+        if m:
+            return ALIAS.get(m.group(1), m.group(1))
+        m = CITY_RX.search(text)
+        if m:
+            return CITY[m.group(1).lower()]
+    return "Online / Global" if ONLINE.search(title + " " + body[:400]) else "Unspecified"
+
+
 def parse_date(s):
     s = re.sub(r"(st|nd|rd|th)\b", "", s.replace(",", "")).strip()
     for fmt in ("%d %B %Y", "%B %d %Y", "%d %b %Y", "%b %d %Y"):
@@ -166,6 +198,6 @@ def run():
         fees = "fee" if jf == "yes" else "free" if jf == "none" else r["fees"]
         v = dict(v, eligible=elig, tech=bool(j.get("tech_relevant", r["tech"])), funded=j.get("funded") or ("likely" if r["funded"] else "unknown"))
         items.append(item(**{k: v[k] for k in ("id", "src", "cat", "title", "org", "url", "apply", "posted", "first_seen", "tags", "deadline", "summary")}, body=v["body"][:1500],
-                          meta=dict(eligible=v["eligible"], tech=v["tech"], funded=v["funded"], fees=fees, reasons=r["reasons"], why=j.get("why"))))
+                          meta=dict(eligible=v["eligible"], tech=v["tech"], funded=v["funded"], fees=fees, country=country_of(v["title"], v["body"]), reasons=r["reasons"], why=j.get("why"))))
     print(f"opps: +{new} new, {len(items)} live, judged {sum('judge' in v['meta'] for v in db.values())}")
     return items

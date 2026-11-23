@@ -54,7 +54,7 @@ const S = {
   shared: null, personal: null, items: [], view: ls.get("view", "today"), q: "", sel: null, limit: 120,
   profile: ls.get("profile", null), marks: ls.get("marks", {}), lastVisit: ls.get("lastVisit", 0),
   reported: new Set(ls.get("reported", [])), snaps: ls.get("snaps", {}),
-  f: Object.assign({ fresh: "7d", kind: "all", locs: [], tracks: [], srcs: [], hideDone: true, hideClosed: true, trust: true, trustMin: 1, sort: "score", elig: "good", fees: "nofee", cats: [], funded: false, pstatus: "all" }, ls.get("filters", {})),
+  f: Object.assign({ fresh: "7d", kind: "all", locs: [], tracks: [], srcs: [], hideDone: true, hideClosed: true, trust: true, trustMin: 1, sort: "score", elig: "good", fees: "nofee", ofresh: "all", odue: "any", country: "", cats: [], funded: false, pstatus: "all" }, ls.get("filters", {})),
 };
 const saveF = () => ls.set("filters", S.f);
 const mark = (id) => S.marks[id] || null;
@@ -163,6 +163,9 @@ function visible(view = S.view) {
     else if (f.elig === "maybe") xs = xs.filter((i) => i.meta?.eligible !== "no");
     if (f.cats.length) xs = xs.filter((i) => f.cats.includes((i.tags || [])[0]));
     if (f.funded) xs = xs.filter((i) => ["full", "likely", "partial"].includes(i.meta?.funded));
+    if (f.country) xs = xs.filter((i) => i.meta?.country === f.country);
+    xs = xs.filter((i) => ageH(i.first_seen || i.posted) <= FRESH[f.ofresh] || ageH(i.posted) <= FRESH[f.ofresh]);
+    if (f.odue !== "any") xs = xs.filter((i) => { const d = daysTo(i.deadline); return d != null && d >= 0 && d <= +f.odue; });
     if (f.fees === "nofee") xs = xs.filter((i) => !["fee", "mixed"].includes(i.meta?.fees));
     else if (f.fees === "free") xs = xs.filter((i) => i.meta?.fees === "free");
     if (!S.profile?.women) xs = xs.filter((i) => !(i.tags || []).includes("women"));
@@ -190,7 +193,7 @@ function tagsFor(i) {
     return [`<span class="tag acc">${esc((i.tags || [])[0] || "opportunity")}</span>`,
       m.eligible === "yes" || m.eligible === "likely" ? '<span class="tag good">Likely eligible</span>' : m.eligible === "no" ? '<span class="tag bad">Not eligible</span>' : '<span class="tag">Check eligibility</span>',
       m.funded === "full" || m.funded === "likely" ? '<span class="tag good">Funded</span>' : "",
-      m.fees === "free" ? '<span class="tag good">No fee</span>' : m.fees === "fee" ? '<span class="tag bad">Application fee</span>' : m.fees === "mixed" ? '<span class="tag warn">Fee unclear</span>' : "", m.tech ? '<span class="tag">Tech</span>' : "",
+      m.fees === "free" ? '<span class="tag good">No fee</span>' : m.fees === "fee" ? '<span class="tag bad">Application fee</span>' : m.fees === "mixed" ? '<span class="tag warn">Fee unclear</span>' : "", m.tech ? '<span class="tag">Tech</span>' : "", m.country && m.country !== "Unspecified" ? `<span class="tag">${esc(m.country)}</span>` : "",
       d != null ? `<span class="tag ${d <= 7 ? "bad" : d <= 21 ? "warn" : ""}">${d < 0 ? "Closed" : "Due " + new Date(i.deadline).toLocaleDateString(undefined, { day: "numeric", month: "short" })}</span>` : ""].join("");
   }
   if (i.src === "program") {
@@ -221,10 +224,14 @@ function filterBar() {
     return `${seg("fresh", [["24h", "24h"], ["3d", "3d"], ["7d", "7d"], ["30d", "30d"]])}${seg("kind", [["all", "All"], ["intern", "Intern"], ["fulltime", "Full-time"]])}
       ${chips("locs", [["blr", "Bengaluru"], ["india", "India"], ["remote", "Remote"]])}${chips("tracks", [["swe", "SWE"], ["backend", "Backend"], ["data", "Data"], ["ai", "AI"], ["infra", "Infra"], ["frontend", "Frontend"]])}
       ${v === "jobs" ? chips("srcs", [["board", "Careers"], ["hn", "HN"]]) : ""}<button class="chip ${f.hideClosed ? "on" : ""}" data-toggle="hideClosed">Hide closed</button><span class="spacer"></span>${sort([["score", "Best fit"], ["new", "Newest"], ["pay", "Pay"]])}`;
-  if (v === "opps")
-    return `${seg("elig", [["good", "Likely eligible"], ["maybe", "Not excluded"], ["all", "All"]])}${seg("fees", [["any", "Any fee"], ["nofee", "No application fee"], ["free", "Confirmed free"]])}
+  if (v === "opps") {
+    const cc = {}; base("opps").forEach((i) => { const c = i.meta?.country || "Unspecified"; cc[c] = (cc[c] || 0) + 1; });
+    const csel = `<select class="sel" data-country aria-label="Country"><option value="">All countries</option>${Object.entries(cc).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<option value="${esc(c)}" ${f.country === c ? "selected" : ""}>${esc(c)} (${n})</option>`).join("")}</select>`;
+    const dsel = `<select class="sel" data-odue aria-label="Deadline"><option value="any">Any deadline</option>${[["7", "Due in 7 days"], ["14", "Due in 14 days"], ["30", "Due in 30 days"], ["60", "Due in 60 days"]].map(([v, l]) => `<option value="${v}" ${f.odue === v ? "selected" : ""}>${l}</option>`).join("")}</select>`;
+    return `${seg("ofresh", [["24h", "24h"], ["3d", "3d"], ["7d", "7d"], ["30d", "30d"], ["all", "All"]])}${csel}${dsel}${seg("elig", [["good", "Likely eligible"], ["maybe", "Not excluded"], ["all", "All"]])}${seg("fees", [["any", "Any fee"], ["nofee", "No application fee"], ["free", "Confirmed free"]])}
       ${chips("cats", [["internship", "Internships"], ["fellowship", "Fellowships"], ["summer school", "Summer schools"], ["scholarship", "Scholarships"], ["competition", "Competitions"], ["hackathon", "Hackathons"], ["conference", "Conferences"], ["grant", "Grants"]])}
       <button class="chip ${f.funded ? "on" : ""}" data-toggle="funded">Funded</button><span class="spacer"></span>${sort([["score", "Best fit"], ["deadline", "Deadline"], ["new", "Newest"]])}`;
+  }
   if (v === "programs") return seg("pstatus", [["all", "All"], ["open", "Open"], ["watching", "Watching"], ["closed", "Closed"]]);
   if (v === "today") return `<span class="sub" style="color:var(--ink-3);font-size:13px">Ranked for ${esc(S.profile?.name || "you")} · ${S.profile?.grad} · ${(S.profile?.locs || []).join(", ")}</span><span class="spacer"></span><button class="btn sm ghost" data-cmd="profile">${ic("user")} Edit profile</button>`;
   return "";
@@ -409,7 +416,13 @@ document.addEventListener("click", (e) => {
   if (t.classList.contains("card")) { S.sel = t.dataset.id; render(); }
 });
 document.addEventListener("input", (e) => { if (e.target.id === "q") { S.q = e.target.value; S._refocus = true; render(); } });
-document.addEventListener("change", (e) => { if (e.target.matches("[data-sort]")) { S.f.sort = e.target.value; saveF(); render(); } });
+document.addEventListener("change", (e) => {
+  if (e.target.matches("[data-sort]")) S.f.sort = e.target.value;
+  else if (e.target.matches("[data-country]")) S.f.country = e.target.value;
+  else if (e.target.matches("[data-odue]")) S.f.odue = e.target.value;
+  else return;
+  saveF(); render();
+});
 document.addEventListener("keydown", (e) => {
   if (!S.shared) return;
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); return palette(); }
