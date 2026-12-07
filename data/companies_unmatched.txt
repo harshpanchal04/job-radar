@@ -1,7 +1,8 @@
+APT Portfolio
+AccioJob
 Adalat AI
 Adobe
 Aiven
-AlgoTest
 AlgoUniversity
 Allen Institute for AI
 AlphaGrep
@@ -54,6 +55,7 @@ Confluent
 Couchbase
 Coulomb AI
 CrewAI
+Cursor
 D. E. Shaw
 DRW
 Da Vinci
@@ -132,6 +134,7 @@ Marqeta
 Marshall Wace
 Material Depot
 Meltano
+Mem0
 Microsoft
 Millennium
 Mistral AI
@@ -173,6 +176,7 @@ Qube Research & Technologies
 QuestDB
 Radix Trading
 Rakuten
+RamAIn
 Rapido
 Razorpay
 Red Hat
@@ -189,6 +193,7 @@ Salesforce
 Samsung
 Scapia
 Scrut Automation
+ServiceNow
 Setu
 ShareChat
 ShortLoop
@@ -210,6 +215,7 @@ Susquehanna
 Swadesh
 Tower Research
 Two Sigma
+Uber
 Udaan
 Ultrahuman
 Ultraviolette
@@ -224,6 +230,7 @@ Wifi Dabba, Inc.
 Wolverine
 XTX Markets
 Yellow.ai
+Zed
 Zepto
 Zerodha
 Zetwerk
