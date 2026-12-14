@@ -1,5 +1,4 @@
 APT Portfolio
-AccioJob
 Adalat AI
 Adobe
 Aiven
@@ -86,7 +85,6 @@ Gnani.ai
 GoSats
 Goldman Sachs
 Google
-GroMo
 Groq
 Gupshup
 Harness
@@ -104,7 +102,6 @@ Hyperface
 IMT Care
 Indeed
 Infer
-InferEdge
 Infinity
 Inito
 Intuit
@@ -134,7 +131,6 @@ Marqeta
 Marshall Wace
 Material Depot
 Meltano
-Mem0
 Microsoft
 Millennium
 Mistral AI
@@ -193,7 +189,6 @@ Salesforce
 Samsung
 Scapia
 Scrut Automation
-ServiceNow
 Setu
 ShareChat
 ShortLoop
