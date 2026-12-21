@@ -5,7 +5,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "adyen",
-  "n": 235
+  "n": 201
  },
  {
   "name": "Affirm",
@@ -13,7 +13,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "affirm",
-  "n": 220
+  "n": 217
  },
  {
   "name": "Airbyte",
@@ -21,7 +21,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "airbyte",
-  "n": 12
+  "n": 10
  },
  {
   "name": "Airwallex",
@@ -29,7 +29,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "airwallex",
-  "n": 528
+  "n": 522
  },
  {
   "name": "Akuna Capital",
@@ -37,7 +37,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "akunacapital",
-  "n": 32
+  "n": 31
  },
  {
   "name": "Anthropic",
@@ -45,7 +45,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "anthropic",
-  "n": 717
+  "n": 722
  },
  {
   "name": "Anyscale",
@@ -53,7 +53,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "anyscale",
-  "n": 24
+  "n": 21
  },
  {
   "name": "Apollo Research",
@@ -69,7 +69,7 @@
   "src": "frontier",
   "ats": "greenhouse",
   "slug": "arcinstitute",
-  "n": 22
+  "n": 23
  },
  {
   "name": "Arize AI",
@@ -77,7 +77,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "arizeai",
-  "n": 15
+  "n": 16
  },
  {
   "name": "Baseten",
@@ -101,7 +101,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "block",
-  "n": 179
+  "n": 178
  },
  {
   "name": "Braintrust",
@@ -117,7 +117,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "brave",
-  "n": 10
+  "n": 5
  },
  {
   "name": "Brex",
@@ -125,7 +125,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "brex",
-  "n": 284
+  "n": 278
  },
  {
   "name": "Buildkite",
@@ -133,7 +133,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "buildkite",
-  "n": 17
+  "n": 19
  },
  {
   "name": "Canonical",
@@ -141,15 +141,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "canonical",
-  "n": 320
- },
- {
-  "name": "Character AI",
-  "tier": 3,
-  "src": "frontier",
-  "ats": "ashby",
-  "slug": "character",
-  "n": 13
+  "n": 319
  },
  {
   "name": "Chime",
@@ -157,7 +149,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "chime",
-  "n": 75
+  "n": 76
  },
  {
   "name": "Circle",
@@ -173,7 +165,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "circleci",
-  "n": 17
+  "n": 18
  },
  {
   "name": "ClickHouse",
@@ -181,7 +173,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "clickhouse",
-  "n": 214
+  "n": 224
  },
  {
   "name": "Cloudflare",
@@ -189,7 +181,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "cloudflare",
-  "n": 553
+  "n": 562
  },
  {
   "name": "Cockroach Labs",
@@ -205,7 +197,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "coder",
-  "n": 27
+  "n": 23
  },
  {
   "name": "Cognition",
@@ -213,7 +205,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "cognition",
-  "n": 147
+  "n": 181
  },
  {
   "name": "Cognition / Windsurf",
@@ -221,7 +213,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "cognition",
-  "n": 147
+  "n": 181
  },
  {
   "name": "Cohere",
@@ -229,7 +221,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "cohere",
-  "n": 115
+  "n": 135
  },
  {
   "name": "Coinbase",
@@ -237,7 +229,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "coinbase",
-  "n": 246
+  "n": 221
  },
  {
   "name": "CoreWeave",
@@ -245,7 +237,7 @@
   "src": "frontier",
   "ats": "greenhouse",
   "slug": "coreweave",
-  "n": 328
+  "n": 330
  },
  {
   "name": "Cred",
@@ -261,7 +253,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "databricks",
-  "n": 798
+  "n": 744
  },
  {
   "name": "Datadog",
@@ -269,7 +261,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "datadog",
-  "n": 399
+  "n": 396
  },
  {
   "name": "Decagon",
@@ -285,7 +277,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "deepgram",
-  "n": 41
+  "n": 35
  },
  {
   "name": "Docker",
@@ -293,7 +285,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "docker",
-  "n": 36
+  "n": 28
  },
  {
   "name": "ElevenLabs",
@@ -301,7 +293,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "elevenlabs",
-  "n": 83
+  "n": 84
  },
  {
   "name": "Epoch AI",
@@ -325,7 +317,7 @@
   "src": "frontier",
   "ats": "greenhouse",
   "slug": "figma",
-  "n": 150
+  "n": 152
  },
  {
   "name": "Fireblocks",
@@ -333,7 +325,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "fireblocks",
-  "n": 41
+  "n": 37
  },
  {
   "name": "Fireworks AI",
@@ -349,7 +341,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "fivetran",
-  "n": 177
+  "n": 166
  },
  {
   "name": "Flow Traders",
@@ -357,7 +349,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "flowtraders",
-  "n": 42
+  "n": 43
  },
  {
   "name": "Ghost",
@@ -373,7 +365,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "gitlab",
-  "n": 227
+  "n": 228
  },
  {
   "name": "Glean",
@@ -389,7 +381,7 @@
   "src": "frontier",
   "ats": "greenhouse",
   "slug": "goodfire",
-  "n": 17
+  "n": 16
  },
  {
   "name": "Grafana Labs",
@@ -397,7 +389,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "grafanalabs",
-  "n": 117
+  "n": 104
  },
  {
   "name": "Graviton Research",
@@ -421,7 +413,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "harvey",
-  "n": 335
+  "n": 320
  },
  {
   "name": "IMC Trading",
@@ -429,7 +421,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "imc",
-  "n": 140
+  "n": 136
  },
  {
   "name": "Imbue",
@@ -437,7 +429,7 @@
   "src": "frontier",
   "ats": "greenhouse",
   "slug": "imbue",
-  "n": 2
+  "n": 3
  },
  {
   "name": "Inngest",
@@ -445,7 +437,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "inngest",
-  "n": 2
+  "n": 3
  },
  {
   "name": "Jane Street",
@@ -453,7 +445,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "janestreet",
-  "n": 218
+  "n": 215
  },
  {
   "name": "Jump Trading",
@@ -461,7 +453,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "jumptrading",
-  "n": 67
+  "n": 57
  },
  {
   "name": "Kong",
@@ -469,7 +461,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "kong",
-  "n": 138
+  "n": 131
  },
  {
   "name": "Lambda",
@@ -477,7 +469,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "lambda",
-  "n": 115
+  "n": 116
  },
  {
   "name": "LangChain",
@@ -485,7 +477,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "langchain",
-  "n": 105
+  "n": 101
  },
  {
   "name": "Linear",
@@ -493,7 +485,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "linear",
-  "n": 31
+  "n": 32
  },
  {
   "name": "LinkedIn",
@@ -533,7 +525,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "mattermost",
-  "n": 10
+  "n": 12
  },
  {
   "name": "Meesho",
@@ -557,7 +549,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "mercury",
-  "n": 65
+  "n": 61
  },
  {
   "name": "Mirantis",
@@ -573,7 +565,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "modal",
-  "n": 64
+  "n": 70
  },
  {
   "name": "Mollie",
@@ -581,7 +573,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "mollie",
-  "n": 47
+  "n": 41
  },
  {
   "name": "Monzo",
@@ -621,7 +613,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "netlify",
-  "n": 5
+  "n": 2
  },
  {
   "name": "Notion",
@@ -629,7 +621,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "notion",
-  "n": 171
+  "n": 172
  },
  {
   "name": "Okta",
@@ -637,7 +629,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "okta",
-  "n": 340
+  "n": 335
  },
  {
   "name": "OpenAI",
@@ -645,7 +637,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "openai",
-  "n": 904
+  "n": 907
  },
  {
   "name": "PDT Partners",
@@ -653,7 +645,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "pdtpartners",
-  "n": 15
+  "n": 16
  },
  {
   "name": "PagerDuty",
@@ -661,7 +653,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "pagerduty",
-  "n": 52
+  "n": 43
  },
  {
   "name": "Paxos",
@@ -669,7 +661,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "paxos",
-  "n": 24
+  "n": 26
  },
  {
   "name": "Perplexity",
@@ -677,7 +669,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "perplexity",
-  "n": 147
+  "n": 152
  },
  {
   "name": "Physical Intelligence",
@@ -685,7 +677,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "physicalintelligence",
-  "n": 43
+  "n": 40
  },
  {
   "name": "Pinecone",
@@ -701,7 +693,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "pingcap",
-  "n": 12
+  "n": 15
  },
  {
   "name": "Plaid",
@@ -709,7 +701,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "plaid",
-  "n": 137
+  "n": 129
  },
  {
   "name": "PlanetScale",
@@ -717,7 +709,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "planetscale",
-  "n": 5
+  "n": 4
  },
  {
   "name": "Point72",
@@ -725,7 +717,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "point72",
-  "n": 198
+  "n": 200
  },
  {
   "name": "Polygon Labs",
@@ -749,7 +741,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "posthog",
-  "n": 11
+  "n": 5
  },
  {
   "name": "Prefect",
@@ -757,7 +749,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "prefect",
-  "n": 4
+  "n": 3
  },
  {
   "name": "Proton",
@@ -765,7 +757,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "proton",
-  "n": 46
+  "n": 42
  },
  {
   "name": "Pure Storage",
@@ -773,7 +765,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "purestorage",
-  "n": 450
+  "n": 470
  },
  {
   "name": "Ramp",
@@ -781,7 +773,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "ramp",
-  "n": 186
+  "n": 183
  },
  {
   "name": "Redis",
@@ -789,7 +781,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "redis",
-  "n": 28
+  "n": 24
  },
  {
   "name": "Redwood Research",
@@ -797,7 +789,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "redwoodresearch",
-  "n": 3
+  "n": 4
  },
  {
   "name": "Remote.com",
@@ -813,7 +805,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "replit",
-  "n": 35
+  "n": 33
  },
  {
   "name": "Ripple",
@@ -821,7 +813,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "ripple",
-  "n": 98
+  "n": 99
  },
  {
   "name": "Robinhood",
@@ -829,7 +821,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "robinhood",
-  "n": 189
+  "n": 214
  },
  {
   "name": "Rubrik",
@@ -837,7 +829,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "rubrik",
-  "n": 225
+  "n": 239
  },
  {
   "name": "Runway",
@@ -853,7 +845,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "scaleai",
-  "n": 164
+  "n": 152
  },
  {
   "name": "Schonfeld",
@@ -869,7 +861,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "sentry",
-  "n": 39
+  "n": 36
  },
  {
   "name": "Sierra",
@@ -877,7 +869,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "sierra",
-  "n": 200
+  "n": 192
  },
  {
   "name": "SingleStore",
@@ -885,7 +877,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "singlestore",
-  "n": 38
+  "n": 36
  },
  {
   "name": "Snowflake",
@@ -901,7 +893,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "starburst",
-  "n": 32
+  "n": 31
  },
  {
   "name": "Stripe",
@@ -909,7 +901,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "stripe",
-  "n": 731
+  "n": 735
  },
  {
   "name": "Supabase",
@@ -917,7 +909,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "supabase",
-  "n": 81
+  "n": 83
  },
  {
   "name": "Swiggy",
@@ -925,7 +917,7 @@
   "src": "tier-list",
   "ats": "smartrecruiters",
   "slug": "swiggy",
-  "n": 137
+  "n": 138
  },
  {
   "name": "Sysdig",
@@ -941,7 +933,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "tailscale",
-  "n": 90
+  "n": 98
  },
  {
   "name": "Temporal",
@@ -949,7 +941,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "temporal",
-  "n": 102
+  "n": 103
  },
  {
   "name": "Tinybird",
@@ -965,7 +957,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "togetherai",
-  "n": 78
+  "n": 80
  },
  {
   "name": "Trigger.dev",
@@ -973,7 +965,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "triggerdev",
-  "n": 5
+  "n": 2
  },
  {
   "name": "Twilio",
@@ -981,7 +973,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "twilio",
-  "n": 109
+  "n": 102
  },
  {
   "name": "Unstructured",
@@ -997,7 +989,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "vercel",
-  "n": 77
+  "n": 81
  },
  {
   "name": "Virtu",
@@ -1005,7 +997,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "virtu",
-  "n": 38
+  "n": 40
  },
  {
   "name": "Voleon",
@@ -1021,7 +1013,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "warp",
-  "n": 22
+  "n": 20
  },
  {
   "name": "Weaviate",
@@ -1029,7 +1021,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "weaviate",
-  "n": 2
+  "n": 1
  },
  {
   "name": "Wise",
@@ -1037,7 +1029,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "wise",
-  "n": 18
+  "n": 17
  },
  {
   "name": "Writer",
@@ -1045,7 +1037,7 @@
   "src": "frontier",
   "ats": "ashby",
   "slug": "writer",
-  "n": 49
+  "n": 47
  },
  {
   "name": "Zapier",
@@ -1053,7 +1045,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "zapier",
-  "n": 5
+  "n": 2
  },
  {
   "name": "Zilliz",
@@ -1061,7 +1053,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "zilliz",
-  "n": 12
+  "n": 13
  },
  {
   "name": "n8n",
@@ -1069,7 +1061,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "n8n",
-  "n": 80
+  "n": 77
  },
  {
   "name": "AQR",
@@ -1077,7 +1069,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "aqr",
-  "n": 49
+  "n": 48
  },
  {
   "name": "Atlan",
@@ -1085,7 +1077,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "atlan",
-  "n": 10
+  "n": 9
  },
  {
   "name": "Bitwarden",
@@ -1093,7 +1085,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "bitwarden",
-  "n": 34
+  "n": 24
  },
  {
   "name": "Bureau",
@@ -1117,7 +1109,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "cerebras",
-  "n": 113
+  "n": 109
  },
  {
   "name": "Cisco",
@@ -1133,7 +1125,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "composio",
-  "n": 33
+  "n": 19
  },
  {
   "name": "Dremio",
@@ -1149,7 +1141,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "elastic",
-  "n": 333
+  "n": 323
  },
  {
   "name": "FamPay",
@@ -1165,7 +1157,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "galileo",
-  "n": 15
+  "n": 16
  },
  {
   "name": "Hevo Data",
@@ -1181,7 +1173,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "infisical",
-  "n": 10
+  "n": 11
  },
  {
   "name": "JFrog",
@@ -1189,7 +1181,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "jfrog",
-  "n": 91
+  "n": 85
  },
  {
   "name": "Kodo",
@@ -1205,7 +1197,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "mongodb",
-  "n": 452
+  "n": 453
  },
  {
   "name": "Mozilla",
@@ -1213,7 +1205,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "mozilla",
-  "n": 126
+  "n": 152
  },
  {
   "name": "Navi",
@@ -1221,7 +1213,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "navi",
-  "n": 4
+  "n": 5
  },
  {
   "name": "Netradyne",
@@ -1229,7 +1221,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "netradyne",
-  "n": 26
+  "n": 25
  },
  {
   "name": "New Relic",
@@ -1253,7 +1245,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "nurix",
-  "n": 19
+  "n": 14
  },
  {
   "name": "Observe.ai",
@@ -1261,7 +1253,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "observeai",
-  "n": 8
+  "n": 7
  },
  {
   "name": "Pine Labs",
@@ -1285,7 +1277,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "sarvam",
-  "n": 46
+  "n": 45
  },
  {
   "name": "ServiceNow",
@@ -1293,7 +1285,7 @@
   "src": "tier-list",
   "ats": "smartrecruiters",
   "slug": "servicenow",
-  "n": 2
+  "n": 1
  },
  {
   "name": "Slice",
@@ -1301,7 +1293,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "slice",
-  "n": 9
+  "n": 8
  },
  {
   "name": "Smallest.ai",
@@ -1317,7 +1309,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "startree",
-  "n": 4
+  "n": 3
  },
  {
   "name": "Tekion",
@@ -1325,7 +1317,7 @@
   "src": "tier-list",
   "ats": "ashby",
   "slug": "tekion",
-  "n": 79
+  "n": 51
  },
  {
   "name": "TrueFoundry",
@@ -1333,7 +1325,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "truefoundry",
-  "n": 13
+  "n": 12
  },
  {
   "name": "Whatfix",
@@ -1349,7 +1341,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "worldquant",
-  "n": 80
+  "n": 79
  },
  {
   "name": "Yugabyte",
@@ -1357,7 +1349,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "yugabyte",
-  "n": 18
+  "n": 21
  },
  {
   "name": "Zenoti",
@@ -1365,7 +1357,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "zenoti",
-  "n": 51
+  "n": 50
  },
  {
   "name": "Zeta",
@@ -1381,7 +1373,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "zscaler",
-  "n": 346
+  "n": 341
  },
  {
   "name": "Acron Aviation",
@@ -1397,7 +1389,7 @@
   "src": "seed",
   "ats": "greenhouse",
   "slug": "celonis",
-  "n": 250
+  "n": 248
  },
  {
   "name": "Certa",
@@ -1413,7 +1405,7 @@
   "src": "seed",
   "ats": "ashby",
   "slug": "Clera",
-  "n": 293
+  "n": 313
  },
  {
   "name": "Diagrid",
@@ -1445,7 +1437,7 @@
   "src": "seed",
   "ats": "greenhouse",
   "slug": "fourkites",
-  "n": 11
+  "n": 13
  },
  {
   "name": "Freshworks",
@@ -1453,7 +1445,7 @@
   "src": "tier-list",
   "ats": "smartrecruiters",
   "slug": "freshworks",
-  "n": 111
+  "n": 116
  },
  {
   "name": "Glance",
@@ -1477,7 +1469,7 @@
   "src": "seed",
   "ats": "ashby",
   "slug": "headout",
-  "n": 16
+  "n": 15
  },
  {
   "name": "Hook",
@@ -1493,7 +1485,7 @@
   "src": "seed",
   "ats": "greenhouse",
   "slug": "karya",
-  "n": 37
+  "n": 35
  },
  {
   "name": "Metaforms",
@@ -1525,7 +1517,7 @@
   "src": "seed",
   "ats": "ashby",
   "slug": "oaknorth",
-  "n": 34
+  "n": 25
  },
  {
   "name": "Paytm",
@@ -1557,7 +1549,7 @@
   "src": "seed",
   "ats": "ashby",
   "slug": "secfix",
-  "n": 18
+  "n": 17
  },
  {
   "name": "Share India",
@@ -1573,7 +1565,7 @@
   "src": "tier-list",
   "ats": "greenhouse",
   "slug": "sumologic",
-  "n": 27
+  "n": 26
  },
  {
   "name": "Unacademy",

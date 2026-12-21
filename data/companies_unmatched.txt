@@ -36,6 +36,7 @@ Cal.com
 Cashfree
 Cashfree Payments
 Chainalysis
+Character AI
 Chargebee
 Checkout.com
 Chronosphere
@@ -79,7 +80,6 @@ Finbox
 Five Rings
 Flipkart
 Formbricks
-FrontPage
 Fyle
 Gnani.ai
 GoSats
@@ -117,7 +117,6 @@ Klarna
 Kraken
 Krutrim
 Kuku FM
-Lab0
 Landeed
 Langfuse
 LeadSquared
