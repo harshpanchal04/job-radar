@@ -71,6 +71,7 @@ DuckDuckGo
 Dynatrace
 Eightfold.ai
 Enerjazz
+Enterpret
 Estee Advisors
 Exotel
 Expedia
